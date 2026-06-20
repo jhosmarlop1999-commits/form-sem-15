@@ -1,0 +1,52 @@
+body{
+    display:flex;
+    justify-content:end;
+    align-items:center;
+    min-height:100vh;
+
+    background-image: url("img/fondo1.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.contenedor{
+    width: 350px;
+    margin: 50px auto;
+    padding: 20px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 0 10px gray;
+}
+
+form{
+    background: rgba(255,255,255,0.9);
+    padding: 30px;
+    border-radius: 15px;
+    backdrop-filter: blur(5px);
+}
+
+input{
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0;
+    box-sizing: border-box;
+}
+
+button{
+    width: 100%;
+    padding: 10px;
+    background: #ff000d;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover{
+    background: #0056b3;
+}
+
+#mensaje{
+    margin-top: 10px;
+    font-weight: bold;
+}
